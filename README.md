@@ -70,6 +70,6 @@ Sample lake areas are approximate and the seeded/simulated readings are illustra
 Weighted-arithmetic index: `qi = (Vi - V0) / (Si - V0) * 100` per parameter, weight `wi = 1/Si`,
 `WQI = sum(wi*qi) / sum(wi)`. Each qi is capped at 200. Grades: 0-25 Excellent, 26-50 Good, 51-75 Poor,
 76-100 Very Poor, above 100 Critical. The limits (pH 6.5-8.5, DO >= 5, BOD <= 3, turbidity <= 10, TDS <= 500)
-are indicative and live in `Thresholds.java`: confirm them with your guide and cite the standard you choose.
+are indicative and live in `Thresholds.java`.
 
 
