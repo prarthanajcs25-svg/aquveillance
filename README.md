@@ -1,5 +1,5 @@
 # Aquveillance: Urban Lake Water Quality Monitoring and Restoration Management System
-Java AAT mini-project (26CS3PCOOP) | SDG 6 Clean Water, SDG 11 Sustainable Cities, SDG 13 Climate Action
+Java mini-project | SDG 6 Clean Water, SDG 11 Sustainable Cities, SDG 13 Climate Action
 
 A desktop app built with **Java, JavaFX, JDBC and MySQL**, with sign-in, four user roles and a clean light interface.
 Record water-quality readings, get an automatic Water Quality Index (WQI) and grade, catch pollution early, and
