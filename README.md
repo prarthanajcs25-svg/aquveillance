@@ -51,7 +51,6 @@ Sample lake areas are approximate and the seeded/simulated readings are illustra
 ## Documentation
 | File | Purpose |
 |---|---|
-| [docs/SETUP_GUIDE.md](docs/SETUP_GUIDE.md) | install, run, GitHub, hosting, demo checklist, troubleshooting |
 | [docs/DIAGRAMS.md](docs/DIAGRAMS.md) | ER, class, security, exception and architecture diagrams |
 | [docs/TEST_CASES.md](docs/TEST_CASES.md) | automated and manual test cases |
 | [docs/index.html](docs/index.html) | project website (GitHub Pages) |
