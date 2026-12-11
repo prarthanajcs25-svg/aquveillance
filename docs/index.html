@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aquveillance | Urban Lake Water Quality Monitoring</title>
+<style>
+  :root {
+    --bg: #f5f9fc; --card: #ffffff; --line: #e1ebf3; --ink: #263b4a; --muted: #6b8396;
+    --brand: #1c93d4; --brand-dark: #0b6fa4; --soft: #e6f3fb;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; color: var(--ink);
+         background: var(--bg); line-height: 1.6; }
+  header.hero { background: linear-gradient(180deg, #ffffff 0%, #e9f4fb 100%); border-bottom: 1px solid var(--line);
+                padding: 72px 24px 56px; text-align: center; }
+  .wrap { max-width: 1060px; margin: 0 auto; }
+  .tag { display: inline-block; background: var(--soft); color: var(--brand-dark); font-weight: 600;
+         padding: 4px 14px; border-radius: 999px; font-size: 13px; margin-bottom: 18px; }
+  h1 { font-size: clamp(34px, 6vw, 54px); margin: 0 0 12px; color: var(--brand-dark); letter-spacing: -0.5px; }
+  .lead { max-width: 720px; margin: 0 auto 26px; color: var(--muted); font-size: 18px; }
+  .btn { display: inline-block; background: var(--brand); color: #fff; text-decoration: none; font-weight: 600;
+         padding: 11px 22px; border-radius: 10px; margin: 4px; }
+  .btn.alt { background: #fff; color: var(--brand-dark); border: 1px solid var(--line); }
+  section { padding: 52px 24px; }
+  h2 { color: var(--brand-dark); font-size: 28px; margin: 0 0 8px; }
+  .sub { color: var(--muted); margin: 0 0 28px; }
+  .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px;
+          box-shadow: 0 2px 10px rgba(30, 90, 140, 0.06); }
+  .card h3 { margin: 0 0 6px; font-size: 17px; color: var(--brand-dark); }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  .pill { display: inline-block; border-radius: 999px; padding: 3px 12px; font-size: 13px; font-weight: 600; margin: 3px 4px 3px 0; color: #fff; }
+  .shots { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  figure { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
+           box-shadow: 0 2px 10px rgba(30, 90, 140, 0.06); }
+  figure img { width: 100%; display: block; border-bottom: 1px solid var(--line); }
+  figcaption { padding: 12px 16px; font-size: 14px; color: var(--muted); }
+  .band { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  code, pre { background: #eef5fb; border-radius: 8px; font-family: Consolas, "DejaVu Sans Mono", monospace; font-size: 14px; }
+  code { padding: 2px 6px; }
+  pre { padding: 16px; overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; background: #fff; border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); font-size: 15px; }
+  th { background: #eef5fb; color: var(--brand-dark); }
+  footer { text-align: center; color: var(--muted); padding: 32px 24px 48px; font-size: 14px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">Java AAT Mini-Project &middot; SDG 6 &middot; SDG 11 &middot; SDG 13</span>
+    <h1>Aquveillance</h1>
+    <p class="lead">Urban lake water quality monitoring and restoration management. Record readings, get an
+       automatic Water Quality Index, catch pollution early and coordinate cleanups, all in one desktop app.</p>
+    <a class="btn" href="#screens">See the app</a>
+    <a class="btn alt" href="#run">How to run it</a>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>The problem</h2>
+    <p class="sub">Bengaluru's lakes are under pressure from sewage inflow, dumping and encroachment, and the records
+       that could warn authorities early are scattered across sheets and reports.</p>
+    <div class="grid">
+      <div class="card"><h3>Track</h3><p>Register lakes and monitoring stations, then log pH, dissolved oxygen, BOD, turbidity and TDS.</p></div>
+      <div class="card"><h3>Score</h3><p>Every reading becomes a Water Quality Index and a grade from Excellent to Critical.</p></div>
+      <div class="card"><h3>Alert</h3><p>Parameters over their limits raise alerts, and a Critical lake opens an incident automatically.</p></div>
+      <div class="card"><h3>Restore</h3><p>Recommended actions for every failing parameter, plus cleanup tasks with priorities, deadlines and volunteers.</p></div>
+      <div class="card"><h3>Analyse</h3><p>Grade distribution, monthly trends, zone comparison and parameter compliance across all lakes.</p></div>
+      <div class="card"><h3>Protect</h3><p>Sign-in with four roles, salted password hashing, lockout, inactivity sign-out and an audit log.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="roles">
+  <div class="wrap">
+    <h2>Built for real users</h2>
+    <p class="sub">Each person sees only what their role needs.</p>
+    <table>
+      <tr><th>Role</th><th>What they can do</th></tr>
+      <tr><td><b>Administrator</b></td><td>Everything: lakes, users, volunteers, activity log, simulator, reports</td></tr>
+      <tr><td><b>Inspector</b></td><td>Add readings, manage stations, incidents and cleanup tasks, view analytics and restoration advice</td></tr>
+      <tr><td><b>Volunteer</b></td><td>See and update only their own cleanup tasks, report incidents</td></tr>
+      <tr><td><b>Citizen</b></td><td>View lake health and report pollution; can sign up on their own</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="screens">
+  <div class="wrap">
+    <h2>Screens</h2>
+    <p class="sub">A JavaFX desktop interface with a clean, light theme.</p>
+    <div class="shots">
+      <figure><img src="img/login.png" alt="Login"><figcaption><b>Sign in</b>: login, citizen sign-up and first-run administrator setup.</figcaption></figure>
+      <figure><img src="img/dashboard.png" alt="Dashboard"><figcaption><b>Dashboard</b>: lake ranking, WQI chart and live alerts.</figcaption></figure>
+      <figure><img src="img/analytics.png" alt="Analytics"><figcaption><b>Analytics</b>: grade mix, monthly trend, zone comparison and compliance.</figcaption></figure>
+      <figure><img src="img/readings.png" alt="Water readings"><figcaption><b>Water readings</b>: instant WQI, alerts, advice and a trend chart.</figcaption></figure>
+      <figure><img src="img/restoration.png" alt="Restoration"><figcaption><b>Restoration</b>: recommended actions with priorities.</figcaption></figure>
+      <figure><img src="img/incidents.png" alt="Incidents"><figcaption><b>Incidents</b>: reports from staff, volunteers and citizens.</figcaption></figure>
+      <figure><img src="img/tasks.png" alt="Cleanup tasks"><figcaption><b>Cleanup tasks</b>: priority, deadline, volunteer and status.</figcaption></figure>
+      <figure><img src="img/lakes.png" alt="Lakes and stations"><figcaption><b>Lakes &amp; stations</b>: search, add, edit and manage water bodies.</figcaption></figure>
+      <figure><img src="img/users.png" alt="Users"><figcaption><b>Users</b>: accounts, roles and access (administrators).</figcaption></figure>
+      <figure><img src="img/role_citizen_report.png" alt="Citizen view"><figcaption><b>Citizen view</b>: a simple report screen and personal history.</figcaption></figure>
+      <figure><img src="img/role_volunteer_tasks.png" alt="Volunteer view"><figcaption><b>Volunteer view</b>: only the tasks assigned to them.</figcaption></figure>
+      <figure><img src="img/simulator.png" alt="Sensor simulator"><figcaption><b>Sensor simulator</b>: one thread per station writing through JDBC.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>How the score works</h2>
+    <p class="sub">A weighted-arithmetic index: each parameter is rated against its permissible limit, weighted by the inverse of that limit, then averaged.</p>
+    <p>
+      <span class="pill" style="background:#2e7d32">0-25 Excellent</span>
+      <span class="pill" style="background:#7cb342">26-50 Good</span>
+      <span class="pill" style="background:#f9a825">51-75 Poor</span>
+      <span class="pill" style="background:#ef6c00">76-100 Very Poor</span>
+      <span class="pill" style="background:#c62828">Above 100 Critical</span>
+    </p>
+    <p><code>qi = (Vi &minus; V0) / (Si &minus; V0) &times; 100</code> &nbsp; <code>WQI = &Sigma;(wi&middot;qi) / &Sigma;wi</code> &nbsp; with &nbsp; <code>wi = 1 / Si</code></p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Built with</h2>
+    <p class="sub">Core Java and a relational database.</p>
+    <table>
+      <tr><th>Layer</th><th>Technology</th></tr>
+      <tr><td>Language</td><td>Java 17+ (OOP: inheritance, interfaces, generics, collections, threads, exceptions, file I/O)</td></tr>
+      <tr><td>Interface</td><td>JavaFX (tables, charts, dialogs, CSS theme)</td></tr>
+      <tr><td>Database</td><td>MySQL 8 through JDBC (8 tables, foreign keys, joins, aggregates)</td></tr>
+      <tr><td>Security</td><td>Role-based access, PBKDF2 password hashing, lockout, audit log</td></tr>
+      <tr><td>Build</td><td>Maven</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="run">
+  <div class="wrap">
+    <h2>Run it</h2>
+    <p class="sub">Aquveillance is a desktop application, so you run it on your own computer.</p>
+<pre>git clone https://github.com/YOUR-USERNAME/aquveillance.git
+cd aquveillance
+# 1. create the database:  run sql/schema.sql in MySQL
+# 2. put your MySQL password in db.properties, run SeedData once, sign in as admin / Admin@123
+mvn javafx:run</pre>
+    <p>Full instructions are in <a href="SETUP_GUIDE.md">SETUP_GUIDE.md</a>.</p>
+  </div>
+</section>
+
+<footer>
+  Aquveillance &middot; Object Oriented Java Programming (26CS3PCOOP) &middot; B.M.S. College of Engineering<br>
+  Team members: add your names here
+</footer>
+
+</body>
+</html>

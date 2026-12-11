@@ -1,0 +1,16 @@
+# build output
+target/
+out/
+*.class
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+# OS
+.DS_Store
+Thumbs.db
+# local secrets (commit db.properties.example instead if you put a real password in db.properties)
+db.properties

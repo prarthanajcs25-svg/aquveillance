@@ -1,0 +1,9 @@
+package com.aquveillance.model;
+
+/** Every action the app can allow or deny. Roles are defined as sets of permissions. */
+public enum Permission {
+    VIEW_DASHBOARD, VIEW_ANALYTICS, VIEW_LAKES, MANAGE_LAKES, MANAGE_STATIONS,
+    ADD_READING, REPORT_INCIDENT, MANAGE_INCIDENTS,
+    VIEW_TASKS, MANAGE_TASKS, VIEW_OWN_TASKS, UPDATE_OWN_TASKS, MANAGE_VOLUNTEERS,
+    VIEW_RESTORATION, RUN_SIMULATOR, EXPORT_REPORTS, MANAGE_USERS, VIEW_ACTIVITY
+}
